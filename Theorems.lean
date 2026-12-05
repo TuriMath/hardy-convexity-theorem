@@ -2,3 +2,4 @@
 import Theorems.HardyConvexityTheorem.A
 import Theorems.HardyConvexityTheorem.B
 import Theorems.HardyConvexityTheorem.Equiv
+import Theorems.HardyConvexityTheorem.Proof

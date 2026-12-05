@@ -1,0 +1,14 @@
+{
+  "slug": "HardyConvexityTheorem",
+  "issue": "TuriMath/hardy-convexity-theorem#1",
+  "tier": 3,
+  "source": "Hardy 1915; Conway, Functions of One Complex Variable I (via Wikipedia 'Hardy's theorem')",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["DiffContOnCl.circleAverage", "norm_circleAverage_le_circleAverage_norm", "ContinuousLinearMap.circleAverage_comp_comm", "intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt", "MeasureTheory.intervalIntegral_intervalIntegral_swap", "Function.Periodic.intervalIntegral_add_eq", "intervalIntegral.continuous_parametric_intervalIntegral_of_continuous'", "AnalyticOnNhd.is_constant_or_isOpen", "AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq", "IsCompact.exists_isMaxOn"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Route: in log coordinates g(w)=f(exp w) is holomorphic on a half plane, so |g| has the sub-mean-value property on discs. Averaging over Im w and using 2pi-periodicity (Fubini + periodic shift) gives m(t0) <= avg_phi m(t0 + rho cos phi) for m(t)=I(e^t); a continuous function with this property is convex (max-principle argument on D = m - chord, using the rightmost max point). No Poisson kernel, subharmonic theory or Blaschke factorisation needed. Monotone: convex + bounded above near -infinity. Strict: equality forces m flat below r1, so I(r)=|f(0)|, so Im(c f)=0 on circles (equality in |avg f| <= avg |f|), open mapping + identity theorem give f constant."
+}
