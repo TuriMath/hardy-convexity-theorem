@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+b8123a9aa803121101350ebf34e4f8f51d4c459fe62e0e982a64d43f1a8505e3  Theorems/HardyConvexityTheorem/A.lean
+17de31f7ab77cded6c2e4225160f83372d64c40ddd1dc6a4b0ed62eb48c8ff60  Theorems/HardyConvexityTheorem/B.lean
+d7dd2f564a7b9e3217b222e5ef03d99b6a77c682150d11eb7c51c8f5ca05b400  Theorems/HardyConvexityTheorem/Equiv.lean
